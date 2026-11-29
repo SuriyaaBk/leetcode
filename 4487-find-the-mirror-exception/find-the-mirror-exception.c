@@ -12,7 +12,7 @@ int findMirrorException(int* nums, int numsSize) {
     for(int i = 0; i < numsSize; i++) {
         hash[nums[i]] = 1;
     }
-    for(int i = 0; i < numsSize; i++) {
+    for(int i = numsSize - 1; i >= 0; i--) {
         int n = rev(nums[i]);
         if(hash[n] == 0) return nums[i]; 
     }
